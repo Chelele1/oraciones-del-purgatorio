@@ -1,4 +1,4 @@
-const CACHE = "oraciones-v1";
+const CACHE = "oraciones-v2";
 
 self.addEventListener("install", (e) => {
   e.waitUntil(
