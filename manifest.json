@@ -1,0 +1,12 @@
+{
+  "name": "Oraciones por las almas del purgatorio",
+  "short_name": "Oraciones",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#103060",
+  "theme_color": "#103060",
+  "icons": [
+    { "src": "apple-touch-icon.png", "sizes": "180x180", "type": "image/png" }
+  ]
+}
